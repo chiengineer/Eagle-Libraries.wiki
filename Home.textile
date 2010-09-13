@@ -1,1 +1,1 @@
-Welcome to the Eagle-Libraries wiki!
+Check [[Configuring Git and Eagle PCB Editor]] to learn how to configure this project to work with your eagle repository
