@@ -1,0 +1,98 @@
+I put together a guide for configuring your computer and Eagle for utilizing github and starting version controls for hardware projects. Check it out after the jump.
+
+First and foremost download and instal "Git":http://git-scm.com/download.  We'll be working with Version 1.6.6 on OSX 10.5.6 (but that shouldn't really make a difference).  If you don't want to have to type your password every time, you're going to want to "generate an ssh public key":https://github.com/guides/providing-your-ssh-key.  Next create a (free) open source account with "github":https://github.com/signup/free, if you generated a public key enter it in here.
+Now we're going to get into the part of this whole project that (I hope) will really make a difference.  "Eagle":http://www.cadsoftusa.com/download.htm seems to be the defacto standard for open source electronics projects.  We're going to be working with two different repositories.  One for libraries and another for projects.  Our libraries repository will live inside the lbr folder in the default eagle installation directory (EAGLE/lbr/<project name>).  The "initial repository":http://github.com/jkantarek/Eagle-Libraries that is I configured contains my own custom library for "Pumping Station: One":http://pumpingstationone.org, the "Sparkfun library":http://opencircuits.com/SFE_Footprint_Library_Eagle from "Open Circuits":http://opencircuits.com/Main_Page, and the ftp archive of "submitted libraries":ftp://ftp.cadsoft.de/eagle/userfiles/libraries from Cadsoft.
+You can start with the library I created and "download it":http://github.com/jkantarek/Eagle-Libraries/zipball/master into your own library folder, or make a fork to contribute back to this whole project by clicking on the fork button !http://github.com/images/modules/repos/fork_button.png! on "my project page":http://github.com/jkantarek/Eagle-Libraries.
+Git is a terminal application, so open up terminal (Applications->Utilities->Terminal) and navigate to the Eagle application directory (*Use tab to auto complete*).
+
+<pre>
+cd /Applications/EAGLE/lbr
+</pre>
+If you're starting from my project with a fork continue on otherwise check out using a "blank library":#BlankLibrary.
+
+h2. Using a Forked Project (Suggested)
+
+Git is a terminal application, so open up terminal (Applications->Utilities->Terminal) and navigate to the Eagle application directory.
+
+<pre>
+cd /Applications/EAGLE/lbr
+</pre>
+Next you're going to clone your forked git repository to the library folder
+
+<pre>
+git clone git@github.com:<your user name>/Eagle-Libraries.git
+</pre>
+
+<pre>Initialized empty Git repository in /Applications/EAGLE/lbr/Eagle-Libraries/.git/
+remote: Counting objects: 1087, done.
+remote: Compressing objects: 100% (1050/1050), done.
+100% (1087/1087), 12.55MiB | 45 KiB/s%</pre>
+From there everything should be ready to roll. You can use, edit, create as you wish.  Any changes that you make will not be added back to your repository until you commit changes
+
+<pre>
+git commit -m "Enter a message to describe what changed"
+</pre>
+And then push them to the server
+
+<pre>
+git push origin master
+</pre>
+If you want to add specific files or entire folders and subfolders to your fork
+
+<pre>
+git add <filename>
+git add .
+</pre>
+You should now be all set to finish up configuring Eagle and have fun with git versioning your parts libraries from a forked repository, skip down to "Configure Eagle":#eagle to finish up.
+
+h2. "Starting with a Blank Library":
+
+Create a new folder that matches the corrisponding github project and move into it
+
+<pre>
+mkdir Eagle-Library
+cd Eagle-Library
+</pre>
+Initialize your folder
+
+<pre>
+git init
+</pre>
+<pre>
+Initialized empty Git repository in 
+/Applications/EAGLE/lbr/Eagle-Libraries/.git/
+</pre>
+Assign the git folder to a repository on github
+
+<pre>
+git remote add origin git@github.com:<your user name>/Eagle-Libraries.git
+</pre>
+Create a dummie readme file and add it to the repository
+
+<pre>
+touch README
+git add README
+</pre>
+Commit your first file to the repository
+
+<pre>
+git commit -m 'first commit'
+</pre>
+And finally send it to the server
+
+<pre>
+git push origin master
+</pre>
+If you want to add specific files or entire folders and subfolders to your fork
+
+<pre>
+git add <filename>
+git add .
+</pre>
+You should now be all set to finish up configuring Eagle and have fun with git versioning your parts libraries from a forked repository.
+
+h2. "Configure Eagle":
+
+After you've got your git repository up and running you're going to want to configure eagle.  Files included in the library folder aren't enabled by default.  You're going to have to go through and make sure you select "Use All" for the subfolders provided so the little green dot appears to the right side next to libraries in the Control Panel.  Skip lbr-depricated though, those are old files that are no longer compatible with eagle. 
+!http://cloud.github.com/downloads/jkantarek/Eagle-Libraries/Eagle_Configuration.png!
+This setup step is a pain in the neck, but it's the only way to make sure Eagle doesn't choke when you want to edit a library.  When you expand a folder, Eagle analizes all of the files inside of it for compatibility and then gives warning messages when things aren't right, there are about 950 functional libraries, it's a lot to scan through.  Now that everything's available you're ready to go. Go out into the world, add parts, create things and do good things!
