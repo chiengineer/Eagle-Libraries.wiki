@@ -1,0 +1,1 @@
+Copyright to [High Quality PCB](https://www.hqicsubstrate.com/), a leading of [IC substrates](https://www.hqicsubstrate.com/ic-substrates/) manufacturer in China since 2006.
