@@ -1,1 +1,1 @@
-Copyright to [High Quality PCB](https://www.hqicsubstrate.com/), a leading of [IC substrates](https://www.hqicsubstrate.com/ic-substrates/) manufacturer in China since 2006.
+Copyright to [High Quality PCB](https://www.hqicsubstrate.com/), a leading of [IC substrates](https://www.hqicsubstrate.com/ic-substrates/) and [rigid flex PCB](https://www.efpcb.com/products/by-processing-technology/rigid-flex-pcb/) manufacturer in China since 1995.
