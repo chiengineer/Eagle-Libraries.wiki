@@ -1,4 +1,4 @@
-![rigid flex PCB](https://www.efpcb.com/userimages/2025-12/1767181097.webp)
+[rigid flex PCB](https://www.efpcb.com/userfiles/image/1767181266.webp)
 
 The electronics industry is fast advancing towards a higher degree of miniaturization and integration, leading to an unprecedented demand for complex circuit board solutions. Rigid flex PCBs have become a foundational technology that combines the flexibility of the flex circuit with the structural rigid of the rigid circuit board. As 2025 continues to approach, we’re at the best [rigid flex PCB manufacturer](https://www.efpcb.com/pcb-blog/pcb-and-pcb-assembly-news/leading-top-10-rigid-flex-pcb-manufacturers-in-2025/) – catering for a huge range of industries from aerospace to consumer electronics. 
 ## What Is Rigid Flex PCB Technology? 
