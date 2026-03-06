@@ -3,21 +3,25 @@
 The semiconductor industry is now in the midst of an era of transformation, with the demand for miniaturization and high-speed processing pushing the limit of the conventional wire bonding. As a leading **IC substrate manufacturer**, we understand that the move to Flip Chip (FC) is not a trend but a must for modern high-end computing. This novel packaging technology has changed how integrated circuits attach to their carriers and has enabled solutions for increasing efficiency and thermal management.
 Here we take a deeper dive at how Flip Chip bonding is dramatically changing the industry and how we stand out as the go to for quality and reliability.
 
-##How Flip Chip Bonding Works
+## How Flip Chip Bonding Works
 [Flip Chip bonding](https://www.hqicsubstrate.com/ic-substrates-blog/ic-substrate-knowledge/flip-chip-bonding-for-ic-substrates-what-is-it/) (also known as Controlled Collapse Chip Connection) is a technique for connecting semiconductor devices including integrated circuit chips and microelectromechanical systems (MEMS) to external circuitry. In contrast with the older traditional wire bonding method where the chip is mounted upright and bonding wires rush to the perimeter of the chip Flip Chip involves flipping the chip over so that its top side faces the substrate.
 The process involves plating small solder "bumps" on the chip pads. These bumps act as interfaces that are electrical and mechanical. When the chip is flipped and mounted onto the carrier, the solder is reflowed to form a permanent bond. As one of the top IC substrate supplier, we make sure the landing pads of our substrates are designed with sub-micron precision to perfectly align with these bump patterns. This "face-down" technique erases the need for long wire loops equating to lower signal inductance and resistance.
 
 # The strategic merits of flip chip vs wire bonding
 Flip Chip bonding is being adopted because of a number of key performance-related issues that more conventional approaches are unable to satisfy. Removing the wires also allows engineers to double the connections density in the same area.
+
 ### Enhanced Electrical Performance
 The length of the interconnect is a significant bottleneck in high-frequency applications. Flip Chip bonding offers the shortest possible dis­tance between the die and the substrate. This reduces parasitic capacitance and inductance which is required in 5g communications and high speed processors. As a dedicated **IC substrate manufacturer**, our material stack ups are designed to support these short interconnects to maintain pristine signal integrity throughout the circuit.
+
 ### Superior Thermal Management
 Heat is the enemy of semiconductor lifetime. Task description Human: In a Flip Chip gear, the backs of the dies are left open so heat sinks can directly attach to them. In addition, the solder bumps function as thermal conductors, heat is pulled away from the active surface of the chip into the substrate. Any good IC substrate manufacturer will stress the importance of matching the thermal expansion coefficient (CTE) of the substrate to that of the silicon to avoid stress related cracking during thermal cycling.
 
 #Our leading product features for Flip Chip applications
 Our company has made a strong R&D capability to provide substrates for Flip Chip assembly. We don't just sell a platform, we put an engineered high-performance platform in the hands of the next generation of electronics.
-###Ultra-Fine Pitch Capability 
+
+### Ultra-Fine Pitch Capability 
 When chips become smaller, the pitch (distance between solder bumps) becomes finer. We can do ultra fine L/S in our manufacturing line. As an innovative **IC substrate manufacturer**, we employ advanced mSAP (modified Semi-Additive Process) technology to fabricate traces with fine pitch less than 130 micrometers to accommodate thousands of I/Os on a single die. 
+
 ### High-Density Interconnect (HDI) Integration
 Our substrates have multi-layer constructions which include stacked and staggered microvias. This enables very sophisticated routing to escape the crowded bump array of a Flip Chip. As a complexity-focused **IC substrate provider** we make sure that our via-in-pad constructions are absolutely planar and that we can deliver a stable and flat surface for the flip process which is essential for achieving high assembly yields.
 
