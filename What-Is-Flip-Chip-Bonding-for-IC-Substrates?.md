@@ -16,7 +16,9 @@ Heat is the enemy of semiconductor lifetime. Task description Human: In a Flip
 
 #Our leading product features for Flip Chip applications
 Our company has made a strong R&D capability to provide substrates for Flip Chip assembly. We don't just sell a platform, we put an engineered high-performance platform in the hands of the next generation of electronics.
-###Ultra-Fine Pitch Capability When chips become smaller, the pitch (distance between solder bumps) becomes finer. We can do ultra fine L/S in our manufacturing line. As an innovative **IC substrate manufacturer**, we employ advanced mSAP (modified Semi-Additive Process) technology to fabricate traces with fine pitch less than 130 micrometers to accommodate thousands of I/Os on a single die. ### High-Density Interconnect (HDI) Integration
+###Ultra-Fine Pitch Capability 
+When chips become smaller, the pitch (distance between solder bumps) becomes finer. We can do ultra fine L/S in our manufacturing line. As an innovative **IC substrate manufacturer**, we employ advanced mSAP (modified Semi-Additive Process) technology to fabricate traces with fine pitch less than 130 micrometers to accommodate thousands of I/Os on a single die. 
+### High-Density Interconnect (HDI) Integration
 Our substrates have multi-layer constructions which include stacked and staggered microvias. This enables very sophisticated routing to escape the crowded bump array of a Flip Chip. As a complexity-focused **IC substrate provider** we make sure that our via-in-pad constructions are absolutely planar and that we can deliver a stable and flat surface for the flip process which is essential for achieving high assembly yields.
 
 ### Advanced Surface Finishes
