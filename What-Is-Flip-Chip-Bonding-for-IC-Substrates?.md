@@ -16,7 +16,7 @@ The length of the interconnect is a significant bottleneck in high-frequency a
 ### Superior Thermal Management
 Heat is the enemy of semiconductor lifetime. Task description Human: In a Flip Chip gear, the backs of the dies are left open so heat sinks can directly attach to them. In addition, the solder bumps function as thermal conductors, heat is pulled away from the active surface of the chip into the substrate. Any good IC substrate manufacturer will stress the importance of matching the thermal expansion coefficient (CTE) of the substrate to that of the silicon to avoid stress related cracking during thermal cycling.
 
-#Our leading product features for Flip Chip applications
+# Our Leading Product Features for Flip Chip Applications
 Our company has made a strong R&D capability to provide substrates for Flip Chip assembly. We don't just sell a platform, we put an engineered high-performance platform in the hands of the next generation of electronics.
 
 ### Ultra-Fine Pitch Capability 
