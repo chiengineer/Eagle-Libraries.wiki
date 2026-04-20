@@ -34,6 +34,7 @@ Yes. Its shorter signal paths and greater layout density also make it ideal fo
 In general, yes. The processing method is more complex, the cost is higher, but the benefit in performance, miniaturization and reliability is more than worth the cost.
 ### What should I look for in a supplier
 You want technical expertise, demonstrated HDI manufacturing experience, rigorous quality control, a responsive engineering support team, and predictable delivery.
+
 ## Conclusion
 The only reason why a “high density interconnect pcb” is so super popular is plain and simple. It ticks all the boxes for the real demands of today’s electronics: smaller size, more robust performance, higher reliability, and better support for advanced components. With the ever shrinking sizes of electronic devices and higher processing power, the HDI technology will continue to be the solution of choice in many industries.
 At the same time, the role of the supplier should not be ignored. An informed supplier does more than just fabricate the board; it helps with design to optimize the board for manufacturability, and production reliability, and the overall product quality over time. For organizations that are looking for competitive and future ready electronics, high density interconnect pcb is an obvious smart choice. 
