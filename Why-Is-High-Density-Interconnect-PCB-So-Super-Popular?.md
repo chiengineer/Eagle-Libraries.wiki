@@ -15,7 +15,8 @@ Contemporary chips also come in BGA and CSP packages that are quite challenging 
 The feature of HDI board makes it the best choice for processors, memory modules, sensors, and so on with high performance integrated circuits. A robust **supplier** will also evaluate manufacturability early in the project, enabling clients to have the best chance of avoiding design issues before production begins.
 ### Enhanced Reliability
 Another important aspect for the growing market of **high density interconnect PCB** is the reliability. Because the microvia structures are well-designed and the interconnections are optimized, HDI boards typically yield more electrically and mechanically stable solutions compared to traditional designs in miniaturized products.
-Advanced inspection techniques, such as AOI, X-ray testing, and electrical testing, are often utilized by reputable manufacturers to guarantee that every individual board meets the quality standards. Such a degree of dependability is greatly desired in mission-critical applications such as medical devices and automotive control systems. ### Thinner and Lighter Structure
+Advanced inspection techniques, such as AOI, X-ray testing, and electrical testing, are often utilized by reputable manufacturers to guarantee that every individual board meets the quality standards. Such a degree of dependability is greatly desired in mission-critical applications such as medical devices and automotive control systems. 
+### Thinner and Lighter Structure
 Consumers have come to expect portable electronics to be thin and light. A high density interconnect PCB reduces the overall product thickness as it can do more with less routing limitations and better layer layouts.
 For brands where stylish product design is in focus, the right supplier can provide thin-board processing capabilities without sacrificing on strength or yield.
 ## Industries That Typically Use HDI 
