@@ -33,4 +33,4 @@ Sustained 2-digit growth is expected driven by AI related growth, heterogenous�
 **Can you tell me if there are any green initiatives in the manufacturing of flip chip IC substrates?**  
 Yes. Manufacturers are cutting water usage and energy consumption, switching to halogen-free materials and increasing the use of recycled copper and polymers. The development of HQICSUBSTRATE is increasingly influenced by these ecological aspects right from the design phase.
 
-For more please click: [The Status and Development for Flip Chip IC Substrates](https://www.hqicsubstrate.com/ic-substrates-blog/industry-news/the-status-and-development-for-flip-chip-ic-substrates/)
+For more please click: [**The Status and Development for Flip Chip IC Substrates**](https://www.hqicsubstrate.com/ic-substrates-blog/industry-news/the-status-and-development-for-flip-chip-ic-substrates/)
