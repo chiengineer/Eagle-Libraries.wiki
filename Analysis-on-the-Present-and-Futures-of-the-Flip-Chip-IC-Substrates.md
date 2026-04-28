@@ -22,7 +22,7 @@ The competition will likely heat up with more players trying to live up to the
 
 ## FQA
 
-**What differentiates HQICSUBSTRATE from the regular flip chip IC substrate? **
+**What differentiates HQICSUBSTRATE from the regular flip chip IC substrate?**
 
 HQICSUBSTRATE is designed for ultra-high performance with higher line/spacing resolution, better warpage control and tailored thermal and electrical characteristics. These attributes enable it to address even the most aggressive FCBGA applications in AI, datacenter and automotive.
 
