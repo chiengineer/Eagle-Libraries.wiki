@@ -49,19 +49,19 @@ With professional **PCB design** the system can be made from an evaluation platf
 
 ## FQAs for FPGA solution with Raspberry Pi CM4
 
-### Why combine FPGA with Raspberry Pi CM4
+### Why combine FPGA with Raspberry Pi CM4?
 
 **Raspberry Pi** CM4 is great for software, communications, managing data but it is not capable of hard real time timing on Linux. Deterministic sampling and accurate data transfer is managed by the FPGA.
 
-### Why&nbsp;is the FPGA important in this platform
+### Why&nbsp;is the FPGA important in this platform?
 
 The FPGA implementation manages the AD7768 interface, channel synchronization, data buffering, and stable communication with the host processor. It makes the acquisition process reliable and repetitive. ### Why the PCB layout is so important
 A high resolution ADC is vulnerable to noise, ground, clock jitter, and routing errors. Professional **pcb design** maintains signal integrity and allows the final product to meet its performance targets.
 
-### What features does EFPCB offer
+### What features does EFPCB offer?
 
 EFPCB provides support for FPGA related layout, mixed signal routing, multilayer fabrication, assembly and manufacturability review. This makes it an ideal companion to custom data acquisition hardware.
 
-### Can it be tailored for other industries such as agro-based industry and energy
+### Can it be tailored for other industries such as agro-based industry and energy?
 
 Yes. The analog front end, FPGA logic, host interface, enclosure, connectors, sampling rate and software can be customized for industrial, laboratory or embedded product applications. 
