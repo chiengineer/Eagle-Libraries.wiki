@@ -1,4 +1,4 @@
-![MSAP PCB technology](https://www.efpcb.com/pcb-blog/ems-infomation/introduction-to-msap-pcb-technology/)
+![MSAP PCB technology](https://www.efpcb.com/userimages/2026-06/1780915064.webp)
 
 MSAP is an advanced PCB production method for HDI boards with very fine lines and spaces, which stands for Modified Semi Additive Process. Instead of subtracting the copper by etching like in traditional subtractive etching technology, MSAP adds the copper traces more accurately, which brings a wide range of applications in Smartphones, Wearable, Automotive Electronics, Medical Devices, Communication Module as well as the high-end Industrial Control System.
 
