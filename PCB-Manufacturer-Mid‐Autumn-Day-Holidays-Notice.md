@@ -1,0 +1,8 @@
+![PCB Manufacturer Mid-Autumn Day Holidays](https://www.efpcb.com/userfiles/image/1788852968.webp)
+
+To celebrate Mid-Autumn Festival, our PCB, IC substrates, substrate-like PCB, and [PCB assembly](https://www.efpcb.com/products/by-processing-technology/pcba-pcb-assembly-pca/) production facilities will be closed for 3days during September 25th (Fri) ~ September 27th (Sun). We request that all the regions / department in the company arrange well the holiday duty. We should guarantee the practice of safety culture in all process and aspect the prevention and control of accidents to ensure the safety and stability of the epidemic prevention and control work, the safe and stable operation of the PCB factory, IC substrate and SLP factory, printed circuit board assembly factory.
+When any major accident happens during the holidays, the parties concerned must immediately report the accident and handle it according to the regulations. This will ensure the public a safe and tranquil holiday.
+
+Please be advised that production lead times may be longer due to the holiday. You'd better release the orders of any URGENT PCB, IC substrates, substrate-like PCB or PCB assembly immediately. The earlier the better!" This will help us to begin work soon after the holiday. Thank you for your understanding and cooperation about this, wish everyone a safe and happy Mid-Autumn Festival!
+
+If you needed any supports, pelase email to sales@efpcb.com.
