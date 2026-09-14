@@ -24,7 +24,9 @@ Surface conditioning is also as important. Copper surfaces should have the rig
 
 Delamination risk can be significantly reduced by design decisions. Copper-free areas that are too large right next to very dense copper areas will require an uneven amount of resin. Keep copper distribution as even as possible. Microvias should be kept away from high stress areas, and you should not stack too many structures unless the reliability of the design has been tested. In an HDI PCB, the quality of the vias and the interlayer adhesion are closely related, so the design must be for manufacturability.
 
-The conditions during assembly are also important. Weak interfaces can be revealed by high peak reflow temperature, long time above liquidus, fast heating, and repeated rework. The assembler must follow the recommended moisture sensitivity and reflow profile to prevent delamination. The manufacturer should provide explicit handling instructions and, if necessary, add thermal stress testing of boards before shipping. ## Inspection and Corrective Action
+The conditions during assembly are also important. Weak interfaces can be revealed by high peak reflow temperature, long time above liquidus, fast heating, and repeated rework. The assembler must follow the recommended moisture sensitivity and reflow profile to prevent delamination. The manufacturer should provide explicit handling instructions and, if necessary, add thermal stress testing of boards before shipping. 
+
+## Inspection and Corrective Action
 
 Undistorted detection is not achieved with direct observation. Microsection analysis, scanning acoustic microscopy (SAM), thermal stress testing, solder float testing and cross-sectional examination can uncover concealed delamination. Inspection of an HDI PCB is conducted at lamination interfaces, within microvia areas, resin-rich and resin starved areas, and areas adjacent to high copper density.
 
