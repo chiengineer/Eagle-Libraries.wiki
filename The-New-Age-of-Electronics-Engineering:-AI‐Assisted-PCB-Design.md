@@ -6,7 +6,9 @@ Today's [**PCB design**](https://www.efpcb.com/products/pcb-solution/) can no lo
 
 **PCB design** in the past has relied heavily on experience to make many decisions. A senior engineer would see where to place a switch-mode regulator, know how to keep noisy and sensitive circuits separated, and know when a trace length mismatch is going to become problematic. **AI** can learn some of this knowledge by evaluating design rules, legacy projects, simulation results, and manufacturing input. It is not a substitute for engineering judgment but can help teams take better early decisions.
 
-It is not the automation that makes **AI** valuable. Its true strength is large-scale pattern recognition. It has the capability to scan through large databases, highlight weak spots, propose alternatives, and even provide faster iteration times. For companies working on heavy products, this will lead to fewer roadblocks at late stages and build a more predictable **PCB design** process. ## Intelligent Constraints from Requirements
+It is not the automation that makes **AI** valuable. Its true strength is large-scale pattern recognition. It has the capability to scan through large databases, highlight weak spots, propose alternatives, and even provide faster iteration times. For companies working on heavy products, this will lead to fewer roadblocks at late stages and build a more predictable **PCB design** process. 
+
+## Intelligent Constraints from Requirements
 
 It all starts with the Requirements-Driven Applications of the AI. It can harvest source documents such as datasheets, interface standards, mechanical constraints, power budgets, fabrication capabilities, and test requirements before the layout is drafted.
 
