@@ -62,4 +62,4 @@ Assembly success (component survival) and field performance (functional performa
 
 Manufacturing an HDI rigid-flex PCB it involves more than cutting edge equipment. When can only be responsibly created with close collaboration between the designer and manufacturer from earliest design stages. With proper stackup, materials selection, microvias, bend regions, inspection the result is a durable, compact and high performing interconnect solution that meets the demands of electronic packages. 
 
-EFPCB is the market leader and expert in HDI Rigid-flex PCB. Interested to know more details, just write us now at sales(at)efpcb.com or click [https://www.efpcb.com/](https://www.livejournal.com/away?to=https%3A%2F%2Fwww.efpcb.com%2F)
+EFPCB is the market leader and expert in HDI Rigid-flex PCB. Interested to know more details, just write us now at sales(at)efpcb.com or click https://www.efpcb.com/
